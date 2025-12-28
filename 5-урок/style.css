@@ -1,0 +1,29 @@
+table{
+    border:3px;
+    border-collapse: collapse;
+
+}
+
+th{
+    border: 2px solid;
+     
+}
+
+td{
+    border: 2px solid;
+    
+}
+
+img{
+    width: 60px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.a{
+    width: 90px;
+    height: 80px;
+}
+.B{
+    text-align: center;
+}
